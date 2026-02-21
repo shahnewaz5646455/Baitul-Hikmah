@@ -37,7 +37,7 @@ export default function Community() {
       role: "Senior Scholar",
       expertise: "Islamic Philosophy",
       location: "Madinah, KSA",
-      image: "/images/community1.png",
+      image: "/Images/community1.png",
       bio: "Specializing in classical Islamic philosophy and its modern applications. Author of 15+ books on Islamic thought.",
       contributions: "50+ Research Papers • 20+ Books • 100+ Lectures",
       social: {
@@ -53,7 +53,7 @@ export default function Community() {
       role: "Quranic Studies",
       expertise: "Tafsir & Tajweed",
       location: "Cairo, Egypt",
-      image: "/images/community2.png",
+      image: "/Images/community2.png",
       bio: "Leading expert in Quranic sciences with 25 years of teaching experience at Al-Azhar University.",
       contributions: "30+ Research Papers • 500+ Students • 10+ Books",
       social: {
@@ -69,7 +69,7 @@ export default function Community() {
       role: "Hadith Specialist",
       expertise: "Hadith Sciences",
       location: "Istanbul, Turkey",
-      image: "/images/community3.png",
+      image: "/Images/community3.png",
       bio: "Renowned hadith scholar focusing on authentication methodologies and contemporary applications.",
       contributions: "40+ Research Papers • 8 Books • International Speaker",
       social: {
@@ -85,7 +85,7 @@ export default function Community() {
       role: "Community Leader",
       expertise: "Islamic Jurisprudence",
       location: "London, UK",
-      image: "/images/community4.jpeg",
+      image: "/Images/community4.jpeg",
       bio: "Dedicated to bridging traditional Islamic scholarship with Western academic discourse.",
       contributions: "25+ Research Papers • Community Programs • Youth Mentor",
       social: {
@@ -105,7 +105,7 @@ export default function Community() {
       author: "Ahmed Khan",
       role: "Researcher",
       location: "Malaysia",
-      image: "/images/community5.png"
+      image: "/Images/community5.png"
     },
     {
       id: 2,
@@ -113,7 +113,7 @@ export default function Community() {
       author: "Aisha Rahman",
       role: "PhD Candidate",
       location: "USA",
-      image: "/images/community5.png"
+      image: "/Images/community5.png"
     },
     {
       id: 3,
@@ -121,7 +121,7 @@ export default function Community() {
       author: "Omar Farooq",
       role: "Islamic Studies Student",
       location: "UAE",
-      image: "/images/community5.png"
+      image: "/Images/community5.png"
     }
   ];
 

@@ -106,28 +106,28 @@ export default function AboutPage() {
       name: "Dr. Abdullah Al-Rashid",
       role: "Founder & Director",
       bio: "PhD in Islamic Studies from Al-Azhar University. 25+ years of research experience.",
-      image: "/images/community1.png",
+      image: "/Images/community1.png",
       expertise: ["Islamic Philosophy", "Quranic Studies"]
     },
     {
       name: "Prof. Fatima Al-Zahra",
       role: "Head of Research",
       bio: "Former professor at Oxford University. Specializes in Islamic jurisprudence.",
-      image: "/images/community2.png",
+      image: "/Images/community2.png",
       expertise: ["Fiqh", "Women in Islam"]
     },
     {
       name: "Dr. Yusuf Hassan",
       role: "Senior Researcher",
       bio: "Expert in Hadith sciences with 15+ published papers on authentication methods.",
-      image: "/images/community3.png",
+      image: "/Images/community3.png",
       expertise: ["Hadith", "Methodology"]
     },
     {
       name: "Sheikh Mohammed Ali",
       role: "Community Director",
       bio: "Leading community engagement and educational programs worldwide.",
-      image: "/images/community4.png",
+      image: "/Images/community4.png",
       expertise: ["Community Building", "Education"]
     }
   ];

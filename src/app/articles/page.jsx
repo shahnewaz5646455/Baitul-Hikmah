@@ -42,12 +42,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Dr. Abdullah Al-Rashid",
-        avatar: "/images/community1.png",
+        avatar: "/Images/community1.png",
         role: "Senior Scholar"
       },
       category: "History",
       tags: ["Islamic History", "Golden Age", "Scholars"],
-      image: "/images/article1.jpg",
+      image: "/Images/article1.jpg",
       readTime: "8 min read",
       views: 15420,
       likes: 1243,
@@ -64,12 +64,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Prof. Fatima Al-Zahra",
-        avatar: "/images/community2.png",
+        avatar: "/Images/community2.png",
         role: "Islamic Jurisprudence"
       },
       category: "Fiqh",
       tags: ["Shariah", "Islamic Law", "Maqasid"],
-      image: "/images/article2.jpg",
+      image: "/Images/article2.jpg",
       readTime: "12 min read",
       views: 8920,
       likes: 856,
@@ -86,12 +86,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Sheikh Mohammed Ali",
-        avatar: "/images/community3.png",
+        avatar: "/Images/community3.png",
         role: "Quranic Studies"
       },
       category: "Quran",
       tags: ["Tajweed", "Quran", "Recitation"],
-      image: "/images/article3.jpg",
+      image: "/Images/article3.jpg",
       readTime: "10 min read",
       views: 12450,
       likes: 2134,
@@ -108,12 +108,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Dr. Yusuf Hassan",
-        avatar: "/images/community4.png",
+        avatar: "/Images/community4.png",
         role: "Islamic Philosophy"
       },
       category: "Philosophy",
       tags: ["Philosophy", "Reason", "Faith"],
-      image: "/images/article4.jpg",
+      image: "/Images/article4.jpg",
       readTime: "15 min read",
       views: 6780,
       likes: 567,
@@ -130,12 +130,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Dr. Layla Ahmed",
-        avatar: "/images/community5.png",
+        avatar: "/Images/community5.png",
         role: "Islamic History"
       },
       category: "History",
       tags: ["Women", "Scholars", "History"],
-      image: "/images/article5.jpg",
+      image: "/Images/article5.jpg",
       readTime: "11 min read",
       views: 9870,
       likes: 1543,
@@ -152,12 +152,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Prof. Ibrahim Khalil",
-        avatar: "/images/community1.png",
+        avatar: "/Images/community1.png",
         role: "Hadith Studies"
       },
       category: "Hadith",
       tags: ["Hadith", "Authentication", "Methodology"],
-      image: "/images/article6.jpg",
+      image: "/Images/article6.jpg",
       readTime: "14 min read",
       views: 11230,
       likes: 1876,
@@ -174,12 +174,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Dr. Samira Hassan",
-        avatar: "/images/community2.png",
+        avatar: "/Images/community2.png",
         role: "Islamic Art"
       },
       category: "Art & Culture",
       tags: ["Architecture", "Mosques", "Art"],
-      image: "/images/article7.jpg",
+      image: "/Images/article7.jpg",
       readTime: "9 min read",
       views: 7650,
       likes: 876,
@@ -196,12 +196,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Dr. Omar Farooq",
-        avatar: "/images/community3.png",
+        avatar: "/Images/community3.png",
         role: "Islamic Finance"
       },
       category: "Finance",
       tags: ["Finance", "Banking", "Economics"],
-      image: "/images/article8.jpg",
+      image: "/Images/article8.jpg",
       readTime: "13 min read",
       views: 5430,
       likes: 654,
@@ -218,12 +218,12 @@ export default function ArticlesPage() {
       content: "Full article content here...",
       author: {
         name: "Sheikh Hassan Ali",
-        avatar: "/images/community4.png",
+        avatar: "/Images/community4.png",
         role: "Spiritual Studies"
       },
       category: "Spirituality",
       tags: ["Sufism", "Tasawwuf", "Spirituality"],
-      image: "/images/article9.jpg",
+      image: "/Images/article9.jpg",
       readTime: "16 min read",
       views: 15670,
       likes: 2345,

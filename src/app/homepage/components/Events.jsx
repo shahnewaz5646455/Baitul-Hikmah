@@ -41,7 +41,7 @@ export default function Events() {
       capacity: 300,
       registered: 245,
       category: "Conference",
-      image: "/images/event1.jpg" // You'll need to add these images
+      image: "/Images/event1.jpg" // You'll need to add these images
     },
     {
       id: 2,

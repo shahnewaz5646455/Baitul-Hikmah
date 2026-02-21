@@ -69,7 +69,7 @@ export default function EventsPage() {
       capacity: 300,
       registered: 245,
       price: "Free",
-      image: "/images/event1.jpg",
+      image: "/Images/event1.jpg",
       description: "Join us for a three-day conference exploring the rich legacy of Islamic scholarship and its contemporary relevance.",
       schedule: [
         { day: "Day 1", topics: ["Opening Ceremony", "Keynote: Legacy of Baitul Hikmah"] },

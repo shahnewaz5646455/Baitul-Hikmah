@@ -7,15 +7,15 @@ import Link from "next/link";
 export default function Hero() {
   const images = [
     {
-      src: "/images/heroImg1.jpg",
+      src: "/Images/heroImg1.jpg",
       alt: "Ancient library with towering shelves of knowledge",
     },
     {
-      src: "/images/heroImg2.jpg",
+      src: "/Images/heroImg2.jpg",
       alt: "Illuminated manuscript with golden details",
     },
     {
-      src: "/images/heroImg3.jpg",
+      src: "/Images/heroImg3.jpg",
       alt: "Scholars engaged in deep discussion",
     },
   ];
